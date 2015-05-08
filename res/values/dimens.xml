@@ -37,7 +37,7 @@
     <dimen name="top_text_spacing_digital">4dp</dimen>
     <dimen name="bottom_text_spacing_analog">14dp</dimen>
     <dimen name="bottom_text_spacing_analog_small">6dp</dimen>
-    <dimen name="digital_screensaver_clock_text_size">104sp</dimen>
+    <dimen name="digital_screensaver_clock_text_size">76sp</dimen>
 
     <dimen name="alarm_side_padding">12dip</dimen>
     <dimen name="clock_side_padding">12dip</dimen>
@@ -68,7 +68,7 @@
     <dimen name="alarm_lockscreen_pulse_size">256dp</dimen>
     <dimen name="alarm_lockscreen_bottom_margin">40dp</dimen>
 
-    <dimen name="big_font_size">88sp</dimen>
+    <dimen name="big_font_size">80sp</dimen>
     <dimen name="medium_font_size">56sp</dimen>
     <dimen name="small_font_size">32sp</dimen>
     <dimen name="label_font_size">16sp</dimen>
