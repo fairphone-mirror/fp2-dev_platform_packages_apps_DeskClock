@@ -183,10 +183,28 @@
                 android:layout_marginStart="8dp"
                 android:background="@color/hairline" />
 
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical">
+            <ImageView
+                android:id="@+id/arrow"
+                android:layout_width="@dimen/touch_target_min_size"
+                android:layout_height="@dimen/touch_target_min_size"
+                android:layout_gravity="center_vertical|end"
+                android:layout_marginTop="@dimen/alarm_clock_vertical_margin"
+                android:layout_marginBottom="@dimen/alarm_clock_vertical_margin"
+                android:layout_alignParentRight="true"
+                android:contentDescription="@string/expand_alarm"
+                android:scaleType="center"
+                android:src="@drawable/ic_expand_down" />
             <com.android.deskclock.widget.EllipsizeLayout
                 android:id="@+id/summary"
                 android:layout_width="match_parent"
-                android:layout_height="match_parent"
+                android:layout_height="@dimen/touch_target_min_size"
+                android:layout_toLeftOf="@id/arrow"
+                android:layout_gravity="center_vertical"
+                android:layout_marginTop="@dimen/alarm_clock_vertical_margin"
                 android:layout_marginBottom="@dimen/alarm_clock_vertical_margin"
                 android:gravity="center_vertical">
 
@@ -219,19 +237,8 @@
                     android:textSize="16sp"
                     android:textStyle="bold"
                     android:textColor="@color/clock_white" />
-
             </com.android.deskclock.widget.EllipsizeLayout>
-
-            <ImageView
-                android:id="@+id/arrow"
-                android:layout_width="@dimen/touch_target_min_size"
-                android:layout_height="@dimen/touch_target_min_size"
-                android:layout_gravity="center_vertical|end"
-                android:layout_marginTop="@dimen/alarm_clock_vertical_margin"
-                android:layout_marginBottom="@dimen/alarm_clock_vertical_margin"
-                android:contentDescription="@string/expand_alarm"
-                android:scaleType="center"
-                android:src="@drawable/ic_expand_down" />
+            </RelativeLayout>
         </FrameLayout>
     </FrameLayout>
 
