@@ -675,9 +675,9 @@ public class StopwatchFragment extends DeskClockFragment
     }
 
     private void showBottomSpacerVisibility(boolean lapsVisible) {
-        if (mBottomSpace != null) {
+        /* if (mBottomSpace != null) {
             mBottomSpace.setVisibility(lapsVisible ? View.GONE : View.VISIBLE);
-        }
+        } */
     }
 
     private void startUpdateThread() {

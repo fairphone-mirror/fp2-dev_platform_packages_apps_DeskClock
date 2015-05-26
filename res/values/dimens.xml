@@ -119,7 +119,7 @@
 
     <dimen name="circle_size">280dp</dimen>
     <!-- stopwatch_list_bottom_spacing = footer_button_size + footer_button_layout_margin -->
-    <dimen name="stopwatch_list_bottom_spacing">72dip</dimen>
+    <dimen name="stopwatch_list_bottom_spacing">0dip</dimen>
 
     <dimen name="sw_padding_end">32dp</dimen>
 
