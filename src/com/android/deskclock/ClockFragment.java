@@ -50,7 +50,10 @@ public class ClockFragment extends DeskClockFragment implements OnSharedPreferen
     private final static String TAG = "ClockFragment";
 
     private boolean mButtonsHidden = false;
-    private View mDigitalClock, mAnalogClock, mClockFrame, mHairline;
+    private View mClockFrame;
+    private View mHairline;
+    private AnalogClock mAnalogClock;
+    private DigitalClock mDigitalClock;
     private WorldClockAdapter mAdapter;
     private ListView mList;
     private SharedPreferences mPrefs;
@@ -189,8 +192,9 @@ public class ClockFragment extends DeskClockFragment implements OnSharedPreferen
             setupFakeOverflowMenuButton(menuButton);
         }
 
-        mDigitalClock = mClockFrame.findViewById(R.id.digital_clock);
-        mAnalogClock = mClockFrame.findViewById(R.id.analog_clock);
+
+        mDigitalClock = (DigitalClock) mClockFrame.findViewById(R.id.digital_clock);
+        mAnalogClock = (AnalogClock) mClockFrame.findViewById(R.id.analog_clock);
         Utils.setTimeFormat((TextClock) (mDigitalClock.findViewById(R.id.digital_clock)),
                 (int) getResources().getDimension(R.dimen.main_ampm_font_size));
         View footerView = inflater.inflate(R.layout.blank_footer_view, mList, false);
@@ -302,5 +306,16 @@ public class ClockFragment extends DeskClockFragment implements OnSharedPreferen
         }
         mLeftButton.setVisibility(View.INVISIBLE);
         mRightButton.setVisibility(View.INVISIBLE);
+    }
+
+    @Override
+    public void onDetach() {
+        super.onDetach();
+        if (mDigitalClock != null) {
+            mDigitalClock.onDetachedFromWindow();
+        }
+        if (mAnalogClock != null) {
+            mAnalogClock.onDetachedFromWindow();
+        }
     }
 }
